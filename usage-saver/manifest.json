@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "pack/claude/CLAUDE.md",
+      "sha256": "1dd6b46210cfdfac22c996f20afe7a96ef2c3a53a7ca26fe49dfa20397d89c92",
+      "provider": "claude",
+      "kind": "instructions",
+      "target": "CLAUDE.md"
+    },
+    {
+      "path": "pack/claude/settings.json",
+      "sha256": "b2c1a54d129aef894bda79ea0b3d22fc22cf13c32e38e27081d84e557d9b819e",
+      "provider": "claude",
+      "kind": "config-json",
+      "target": "settings.json"
+    },
+    {
+      "path": "pack/codex/AGENTS.md",
+      "sha256": "f1337f419d5ac235793b0513cef5189670fff8ca6365cb2ec0a2703d5721e6d1",
+      "provider": "codex",
+      "kind": "instructions",
+      "target": "AGENTS.md"
+    },
+    {
+      "path": "pack/codex/config.toml",
+      "sha256": "01ac582b80b74d971b24c9cb367fd8797cf7565f5546f1c2a6f100a795d6bd86",
+      "provider": "codex",
+      "kind": "config-toml",
+      "target": "config.toml"
+    },
+    {
+      "path": "pack/copilot/copilot-instructions.md",
+      "sha256": "3b8c532d9399ead9e0d31ee345d5ae256a730fc32d20dbc8215c0fb549898d27",
+      "provider": "copilot",
+      "kind": "instructions",
+      "target": "copilot-instructions.md"
+    },
+    {
+      "path": "pack/workspace/instructions.md",
+      "sha256": "6cc746d1b7b5bb37b112a87ba8954678c1e782976c6f7a92408537eeac6aa378",
+      "workspace": true,
+      "kind": "instructions",
+      "target": "AGENTS.md"
+    },
+    {
+      "path": "pack/workspace/instructions.md",
+      "sha256": "6cc746d1b7b5bb37b112a87ba8954678c1e782976c6f7a92408537eeac6aa378",
+      "workspace": true,
+      "kind": "instructions",
+      "target": ".claude/CLAUDE.md"
+    },
+    {
+      "path": "pack/workspace/instructions.md",
+      "sha256": "6cc746d1b7b5bb37b112a87ba8954678c1e782976c6f7a92408537eeac6aa378",
+      "workspace": true,
+      "kind": "instructions",
+      "target": "GEMINI.md"
+    }
+  ]
+}

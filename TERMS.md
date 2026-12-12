@@ -57,7 +57,7 @@ Version 1.0. Last updated December 11, 2026. Draft for legal review, not yet in 
 
 5.1 If you follow these Terms, the Owner gives you a limited, personal, non-exclusive, non-transferable, non-sublicensable and revocable licence to install and use Plenara, in executable form only, on devices you own or control, for your own personal or work use.
 
-5.2 This licence covers only official copies of Plenara that you get from the official release page at https://github.com/darealKin/plenara-releases or through Plenara's built-in updater. Copies from anywhere else are not licensed, even if they look identical.
+5.2 This licence covers only official copies of Plenara that you get from the official release page at https://github.com/darealKin/Plenara-AI or through Plenara's built-in updater. Copies from anywhere else are not licensed, even if they look identical.
 
 5.3 Plenara is licensed to you, not sold. The Owner keeps every right not expressly given to you in these Terms. No other right is given by implication or in any other way.
 
@@ -133,7 +133,7 @@ Version 1.0. Last updated December 11, 2026. Draft for legal review, not yet in 
 
 ## 11. Usage Saver
 
-11.1 Usage Saver is an optional pack of configuration and text files, published at https://github.com/darealKin/plenara-usage-saver, that Plenara can apply to try to reduce how much of your Provider limits you use.
+11.1 Usage Saver is an optional pack of configuration and text files, published at https://github.com/darealKin/Plenara-AI/tree/main/usage-saver, that Plenara can apply to try to reduce how much of your Provider limits you use.
 
 11.2 You choose whether to turn Usage Saver on when you add an account. The option is pre-selected, and you can untick it. You can turn it off or remove it at any time in the app.
 
@@ -160,7 +160,7 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 12.4 Connections to GitHub show GitHub your IP address and basic technical details, such as your operating system and app version. GitHub handles them under the GitHub Privacy Statement. The Owner does not use these connections to identify you.
 
-12.5 If you send the Owner personal data, for example in an email or bug report, the [Plenara Privacy Notice](https://github.com/darealKin/plenara-releases/blob/main/PRIVACY.md), available in the app's Settings and on the release page, explains how it is handled and your rights, including under Thailand's Personal Data Protection Act B.E. 2562 (2019). GitHub issues are public, so do not post personal data, passwords, tokens or Your Content in them.
+12.5 If you send the Owner personal data, for example in an email or bug report, the [Plenara Privacy Notice](https://github.com/darealKin/Plenara-AI/blob/main/PRIVACY.md), available in the app's Settings and on the release page, explains how it is handled and your rights, including under Thailand's Personal Data Protection Act B.E. 2562 (2019). GitHub issues are public, so do not post personal data, passwords, tokens or Your Content in them.
 
 12.6 Uninstalling Plenara may not delete its local data. You can delete it by removing Plenara's data folder: `%APPDATA%\Plenara` on Windows, or `~/.config/Plenara` on Linux.
 
@@ -313,4 +313,4 @@ The Owner is not responsible for any delay or failure caused by events beyond th
 - **Owner:** darealKin, the developer of Plenara
 - **Legal and privacy matters:** official.plenara.app@gmail.com
 - **Security reports:** official.plenara.app@gmail.com
-- **Questions and bug reports:** open an issue at https://github.com/darealKin/plenara-releases. Issues are public.
+- **Questions and bug reports:** open an issue at https://github.com/darealKin/Plenara-AI. Issues are public.

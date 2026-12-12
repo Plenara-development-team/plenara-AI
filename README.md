@@ -9,7 +9,7 @@ One desktop app to chat with all your AIs on your own subscriptions.
 
 ## Download
 
-[Latest release](https://github.com/darealKin/plenara-releases/releases/latest)
+[Latest release](https://github.com/darealKin/Plenara-AI/releases/latest)
 
 [Terms of Service](TERMS.md) · [Privacy Notice](PRIVACY.md) · official.plenara.app@gmail.com
 
