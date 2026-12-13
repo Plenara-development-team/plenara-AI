@@ -1,6 +1,6 @@
 # Plenara Privacy Notice
 
-Last updated: December 11, 2026
+Last updated: December 13, 2026
 
 Version 1.0. Draft for legal review, not yet in force.
 
@@ -20,16 +20,26 @@ Version 1.0. Draft for legal review, not yet in force.
 
 2.2 Plenara stores the following only on your computer, in its local data folder:
 
-- your chats and chat history, including pinned chats;
+- your chats and chat history, including pinned chats and the folders and tags you sort them into;
 - your prompt library, rules and per-service rule overrides;
 - the account labels, usage notes, limits and reset times you enter;
+- the usage readings that the Provider Tools report, such as how much of your plan's 5-hour and weekly limits is used, when they reset, and how full a chat's context window is. For ChatGPT, Plenara reads these from the session log that the Codex tool keeps on your computer, and by asking the Codex tool on your computer; it reads only the usage lines it needs and doesn't copy or send that log;
+- the email address, name, plan and workspace of each signed-in account, where the Provider Tool reports them: for Claude, from the Claude Code tool's sign-in status and the display name in its own profile file; for ChatGPT, by asking the Codex tool on your computer (the Codex tool may contact OpenAI with its own sign-in to answer, as it does when you use it). Plenara reads no tokens or passwords for this, and shows these details only in the app on your computer. For other services, only what you type in yourself, marked as typed by you. A backup file keeps what you typed, not what the Provider Tools reported;
 - your settings, such as theme, hotkeys and whether Usage Saver is on;
-- crash-recovery drafts, so an unsent message can be restored after a crash; and
-- a record of which version of the Terms you accepted and when (Terms section 24.10).
+- if you open an AI's web chat in Plenara, the cookies and site data of that website (such as claude.ai or chatgpt.com), kept separately for each account so that you stay signed in there. Plenara doesn't read, copy or send anything from these pages: what you type there goes straight to that Provider's website, as it would in your own browser. "Sign out of ... here" on the web chat window, or removing the account, deletes this data;
+- whether Claude Code reported that an account's plan can't use it, and a limit's reset time if you note one from the web chat yourself;
+- crash-recovery drafts, so an unsent message can be restored after a crash;
+- your Shared memory notes, if you add any: short notes about you that you write yourself or save with "Remember this". Plenara never adds a note by itself. You can edit or delete notes, or turn memory off, on the Memory page;
+- your projects, if you make any: each project's name, instructions, folder, file access setting and project notes, and which chats and task chats belong to it;
+- personal usage stats for the home screen, if you keep them on: counts only, such as how many messages you sent to each AI per day, the hours you use Plenara, limits hit and Compare picks, never the text of your messages. You can turn them off in Settings or reset them at any time;
+- a record of which version of the Terms you accepted and when (Terms section 24.10); and
+- safety copies of the data above, which Plenara takes just before you restore a backup, so you can put your earlier data back. It keeps the five newest and deletes older ones.
 
 2.3 You sign in to each AI service through its Provider Tool's own official sign-in. The Provider Tool keeps its login data in its own folder for each account you add. Plenara is designed not to ask for your Provider passwords and not to read that login data.
 
-2.4 This data stays under your control. We cannot see it, recover it or delete it for you.
+2.4 If you use **Back up to file** in Settings, Plenara writes the data in section 2.2 (except the Terms record) and the files attached to your chats into one file, saved only where you choose. It never puts sign-in data, MCP server settings or program paths in it, and it is never sent anywhere. You can lock the file with a password (AES-256 encryption); if you forget that password, nobody can open the file, including us. Anyone with an unlocked backup file can read your chats, so keep it somewhere safe.
+
+2.5 This data stays under your control. We cannot see it, recover it or delete it for you.
 
 ## 3. Connections Plenara makes itself
 
@@ -42,11 +52,11 @@ Version 1.0. Draft for legal review, not yet in force.
 
 3.2 Like any download, these requests show the service you connect to your IP address and basic technical details, such as your operating system, the app version and the files requested. GitHub handles them under the GitHub General Privacy Statement, and each official download source under its own policy. We do not receive logs of individual requests and do not use these connections to identify you. GitHub may show us total download counts for each release, which do not identify anyone.
 
-3.3 Plenara sends no telemetry, analytics or usage statistics to us or to anyone else. Links you choose to open, such as a Provider's website, open in your own web browser.
+3.3 Plenara sends no telemetry, analytics or usage statistics to us or to anyone else. Your personal usage stats (section 2.2) never leave your computer. Links you choose to open, such as a Provider's website, open in your own web browser. An AI's web chat that you open inside Plenara connects only to that Provider's own website and its sign-in pages; links to anywhere else ask first and open in your own web browser.
 
 ## 4. Who else receives your data, and why
 
-4.1 **AI Providers.** When you send a message, the Provider Tool you chose sends your prompt, any files you attach and the context of the chat to its Provider, such as Anthropic, OpenAI, Google, GitHub (Microsoft) or xAI. Compare mode and ask another AI send it to each Provider you pick. Each Provider handles that data under its own terms and privacy policy, including its own rules on retention and model training. We do not control this and cannot see it.
+4.1 **AI Providers.** When you send a message, the Provider Tool you chose sends your prompt, any files you attach and the context of the chat to its Provider, such as Anthropic, OpenAI, Google, GitHub (Microsoft) or xAI. Compare mode and ask another AI send it to each Provider you pick. If Shared memory is on, Plenara also puts your memory notes before the first message of each new chat or AI session, so those notes go to that Provider too. You can turn memory off for one chat or for every chat. If "Name chats with AI" is on in Settings, after the first answer in a new chat Plenara sends the first message and the start of that answer once more to the same Provider, in a hidden message that asks only for a short title. You can turn this off, and the chat is then named from its first message on your computer. In a project, Plenara also puts the project's instructions and notes before the first message of each chat or AI session in that project, and again after you change them. A project's coordinator chat also gets the result of each task chat when it finishes, and each task chat gets the task the coordinator wrote for it, so one project can send parts of your work to several Providers. Each Provider handles that data under its own terms and privacy policy, including its own rules on retention and model training. We do not control this and cannot see it.
 
 4.2 **Provider Tools and MCP servers.** These are separate programs. They may make their own connections and collect their own data, including their own telemetry, under their own policies. Check each tool's settings if you want to limit this.
 
@@ -87,7 +97,7 @@ Version 1.0. Draft for legal review, not yet in force.
 
 7.1 Plenara is built to keep your data on your device and to limit what can reach it:
 
-- official installers and updates are digitally signed and downloaded over encrypted connections;
+- official installers and updates are published only on the official Plenara-AI release page on GitHub, with their checksums and VirusTotal scan links, are downloaded over encrypted connections, and Plenara checks each update's checksum before installing it. The installers are not code-signed yet, so Windows may show a SmartScreen warning the first time you run one;
 - Plenara checks the digital signature of Remote Configuration and Usage Saver files before using them;
 - Usage Saver is designed to contain configuration and text only, not programs; and
 - Plenara is designed not to ask for or store your Provider passwords, and not to read the login data Provider Tools keep.

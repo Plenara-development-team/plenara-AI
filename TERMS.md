@@ -1,6 +1,6 @@
 # Plenara Terms of Service
 
-Version 1.0. Last updated December 11, 2026. Draft for legal review, not yet in force.
+Version 1.0. Last updated December 12, 2026. Draft for legal review, not yet in force.
 
 **Key points.** This summary is only a guide. The full Terms below control if anything differs.
 
@@ -180,7 +180,7 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 13.5 You must not block, alter or fake updates or Remote Configuration to keep using a version or feature that has been switched off. If you block them, Plenara may stop working, and the Owner is not responsible for problems with versions that are out of date.
 
-13.6 Official Plenara files are digitally signed. Install Plenara and its updates only from the official sources in section 5.2.
+13.6 Official Plenara installers and updates are published only on the official Plenara-AI release page on GitHub (section 5.2), with their checksums and VirusTotal scan links, and Plenara checks each update's checksum before installing it. The installers are not code-signed yet, so Windows may show a SmartScreen warning ("Windows protected your PC") the first time you run one. Install Plenara and its updates only from the official sources in section 5.2.
 
 ## 14. Price
 
