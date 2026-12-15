@@ -1,9 +1,0 @@
-{
-  "effortLevel": "medium",
-  "env": {
-    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "75",
-    "CLAUDE_CODE_DISABLE_TERMINAL_TITLE": "1",
-    "CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION": "false",
-    "CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS": "1"
-  }
-}

@@ -1,4 +1,0 @@
-# Usage Saver for Codex. Top-level keys only.
-model_reasoning_effort = "medium"
-model_reasoning_summary = "concise"
-model_verbosity = "low"
