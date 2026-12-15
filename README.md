@@ -9,7 +9,8 @@ One desktop app to chat with all your AIs on your own subscriptions.
 
 ## Download
 
-[Latest release](https://github.com/darealKin/Plenara-AI/releases/latest)
+- **Windows 10/11 (64-bit):** [Plenara-Setup-1.34.0.exe](download/Plenara-Setup-1.34.0.exe)
+- **All downloads (Windows and Linux):** [Latest release](https://github.com/darealKin/Plenara-AI/releases/latest)
 
 [Terms of Service](TERMS.md) · [Privacy Notice](PRIVACY.md) · official.plenara.app@gmail.com
 
