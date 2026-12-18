@@ -1,6 +1,6 @@
 # Plenara Terms of Service
 
-Version 1.0. Last updated December 12, 2026. Draft for legal review, not yet in force.
+Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in force.
 
 **Key points.** This summary is only a guide. The full Terms below control if anything differs.
 
@@ -45,7 +45,7 @@ Version 1.0. Last updated December 12, 2026. Draft for legal review, not yet in 
 
 ## 4. What Plenara is, and what it is not
 
-4.1 Plenara is free desktop software for Windows and Linux. It gives you one window to use AI services you already have, by running each Provider's own official Provider Tool on your computer.
+4.1 Plenara is free desktop software for Windows, macOS and Linux. It gives you one window to use AI services you already have, by running each Provider's own official Provider Tool on your computer.
 
 4.2 Plenara does not provide AI services. It does not sell access to AI models, resell subscriptions, use API keys on your behalf or scrape Provider websites. All AI processing is done by Providers under your own Provider Accounts.
 
@@ -145,7 +145,7 @@ Version 1.0. Last updated December 12, 2026. Draft for legal review, not yet in 
 
 ## 12. Your data and privacy
 
-12.1 Plenara stores Your Content, chat history, account labels, usage notes, rules, prompt library and settings only on your computer. The Owner does not receive, collect, sell or share them.
+12.1 Plenara stores Your Content, chat history, account labels, usage notes, rules, prompt library and settings only on your computer, and, only if you use Cloud sync (section 12.7), as an encrypted copy in your own Google Drive. The Owner does not receive, collect, sell or share them.
 
 12.2 Plenara does not include telemetry, analytics, advertising or tracking.
 
@@ -154,7 +154,8 @@ Version 1.0. Last updated December 12, 2026. Draft for legal review, not yet in 
 - (a) to the Provider you use, through its Provider Tool, which sends your prompts, attachments and context to that Provider under the Provider's privacy policy;
 - (b) to GitHub, to check for and download updates, Remote Configuration and Usage Saver files;
 - (c) to a Provider's official download site, when you choose a one-click install of its Provider Tool in Plenara, to download that tool; and
-- (d) to any MCP server or other service you set up yourself.
+- (d) to any MCP server or other service you set up yourself; and
+- (e) to Google, only if you sign in with Google for Cloud sync (section 12.7).
 
 Provider Tools and MCP servers are separate programs. They may make their own connections and collect their own data, including telemetry, under their own policies, which the Owner does not control. Links you choose to open, such as a Provider's website, open in your web browser.
 
@@ -162,7 +163,9 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 12.5 If you send the Owner personal data, for example in an email or bug report, the [Plenara Privacy Notice](https://github.com/darealKin/Plenara-AI/blob/main/PRIVACY.md), available in the app's Settings and on the release page, explains how it is handled and your rights, including under Thailand's Personal Data Protection Act B.E. 2562 (2019). GitHub issues are public, so do not post personal data, passwords, tokens or Your Content in them.
 
-12.6 Uninstalling Plenara may not delete its local data. You can delete it by removing Plenara's data folder: `%APPDATA%\Plenara` on Windows, or `~/.config/Plenara` on Linux.
+12.6 Uninstalling Plenara may not delete its local data. You can delete it by removing Plenara's data folder: `%APPDATA%\Plenara` on Windows, `~/Library/Application Support/Plenara` on macOS, or `~/.config/Plenara` on Linux.
+
+12.7 **Sign in with Google and Cloud sync.** Signing in with Google is optional, and Plenara works fully without it. If you sign in, Plenara saves an encrypted copy of your Plenara data in a hidden app folder in your own Google Drive and can bring it back on another computer. Your Google account and Google Drive are Third-Party Services: Google's terms and privacy policy apply to them, the copy counts in your Drive storage, and the Owner does not control or run them and runs no server of its own for this. The copy is encrypted with a sync password you choose. Keep it safe: if you forget it, nobody can open the copies, including the Owner. Restoring a copy replaces the data on that computer (Plenara keeps a safety copy first), and sign-ins to Provider Tools are never in it, so you sign in to them again on each computer. Cloud sync is a convenience, not a guaranteed backup: section 9.4 still applies, and sections 17 and 18 apply to it like the rest of Plenara.
 
 ## 13. Updates, Remote Configuration and kill switches
 
@@ -180,7 +183,7 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 13.5 You must not block, alter or fake updates or Remote Configuration to keep using a version or feature that has been switched off. If you block them, Plenara may stop working, and the Owner is not responsible for problems with versions that are out of date.
 
-13.6 Official Plenara installers and updates are published only on the official Plenara-AI release page on GitHub (section 5.2), with their checksums and VirusTotal scan links, and Plenara checks each update's checksum before installing it. The installers are not code-signed yet, so Windows may show a SmartScreen warning ("Windows protected your PC") the first time you run one. Install Plenara and its updates only from the official sources in section 5.2.
+13.6 Official Plenara installers and updates are published only on the official Plenara-AI release page on GitHub (section 5.2), with their checksums and VirusTotal scan links, and Plenara checks each update's checksum before installing it. The installers are not code-signed yet, so Windows may show a SmartScreen warning ("Windows protected your PC") the first time you run one. The macOS app is not signed with an Apple developer certificate or notarized by Apple, so macOS asks you to allow it once in System Settings (Privacy & Security) the first time you open it. On macOS, Plenara does not install updates by itself: it tells you when a new version is out and opens its download on the official release page, and you install it yourself. Install Plenara and its updates only from the official sources in section 5.2.
 
 ## 14. Price
 
