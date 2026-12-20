@@ -1,11 +1,12 @@
 # Plenara Terms of Service
 
-Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in force.
+Version 1.0. Last updated December 20, 2026. Draft for legal review, not yet in force.
 
 **Key points.** This summary is only a guide. The full Terms below control if anything differs.
 
 - Plenara is free, closed-source software made by an independent developer. It is not affiliated with any AI company.
 - It runs the official AI tools you install, on your own accounts. You must follow each provider's rules.
+- Official builds ask you to sign in with a Google account before you can use them. Plenara has no account of its own, and the Owner doesn't receive your Google details.
 - Your chat history is stored only on your computer, and the Owner never receives it. Your prompts go to the AI provider you choose. Plenara itself has no telemetry.
 - You may use Plenara, but you may not copy, modify, reverse engineer, resell or redistribute it.
 - Plenara is provided "as is", and the Owner's liability is limited as far as the law allows.
@@ -36,10 +37,11 @@ Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in 
 
 ## 3. Eligibility
 
-3.1 You may use Plenara only if both of these are true:
+3.1 You may use Plenara only if all of these are true:
 
 - (a) you have reached the age of majority under Thai law (20 years) and under the law where you live, or your parent or legal guardian has agreed to these Terms for you and is responsible for your use; and
-- (b) you meet the minimum age and every other requirement of each Provider you use.
+- (b) you meet the minimum age and every other requirement of each Provider you use; and
+- (c) for official builds, you have a Google account you can sign in with (section 12.7).
 
 3.2 You may not use Plenara if any law that applies to you, including sanctions law, forbids you from receiving or using it (section 21).
 
@@ -97,7 +99,7 @@ Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in 
 
 8.2 **Provider terms come first.** Each Provider's terms, usage policies, privacy policy and limits apply to your use of its service through Plenara. You must read and follow them. If they forbid something Plenara lets you do, you must not do it.
 
-8.3 **More than one account.** Plenara lets you add more than one account for a service and switch between them yourself. It never switches accounts automatically to avoid a limit. You are responsible for making sure each Provider allows you to hold and switch between those accounts. You must not use Plenara to get around usage limits, to share one account among several people, or to avoid a suspension or ban, where the Provider does not allow it.
+8.3 **More than one account.** Plenara lets you add more than one account for a service and switch between them yourself. Outside Auto mode, it never switches accounts automatically. In Auto mode, when "Try my other accounts first" is on in Settings (it is on unless you turn it off), Plenara moves a message to another of your own signed-in accounts for the same service when the account you picked is at its limit, and shows this in the chat; you can turn that setting off at any time. You are responsible for making sure each Provider allows you to hold and switch between those accounts. You must not use Plenara to get around usage limits, to share one account among several people, or to avoid a suspension or ban, where the Provider does not allow it.
 
 8.4 **Charges.** Plenara asks you before an action uses paid extra usage, credits or overage that it can detect. That prompt is only a convenience: Plenara cannot see every charge, and Providers may change how they bill. All charges are between you and the Provider, and you are responsible for them, whether or not Plenara warned you.
 
@@ -105,7 +107,7 @@ Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in 
 
 8.6 **No responsibility for Providers.** To the maximum extent permitted by law, the Owner is not responsible for Third-Party Services, or for any suspension, ban, restriction, rate limit, data loss, charge, outage, policy change or other action by a Provider, including action taken because you used Plenara.
 
-8.7 **Third-party software.** Provider Tools, MCP servers and other third-party software come under their own licences and terms. Plenara may show you setup steps or commands, but you decide whether to install that software, from its official source, at your own risk.
+8.7 **Third-party software.** Provider Tools, MCP servers and other third-party software come under their own licences and terms. Plenara may show you setup steps or commands, but you decide whether to install that software, from its official source, at your own risk. Connectors on the Connectors & MCP page are MCP servers run by the services they name (such as GitHub, Notion or Google), not by the Owner; you connect them with your own account on that service and use them under that service's terms.
 
 ## 9. Your responsibilities
 
@@ -155,7 +157,7 @@ Version 1.0. Last updated December 18, 2026. Draft for legal review, not yet in 
 - (b) to GitHub, to check for and download updates, Remote Configuration and Usage Saver files;
 - (c) to a Provider's official download site, when you choose a one-click install of its Provider Tool in Plenara, to download that tool; and
 - (d) to any MCP server or other service you set up yourself; and
-- (e) to Google, only if you sign in with Google for Cloud sync (section 12.7).
+- (e) to Google, for the Google sign-in that official builds require and, if you turn it on, Cloud sync (section 12.7).
 
 Provider Tools and MCP servers are separate programs. They may make their own connections and collect their own data, including telemetry, under their own policies, which the Owner does not control. Links you choose to open, such as a Provider's website, open in your web browser.
 
@@ -165,7 +167,7 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 12.6 Uninstalling Plenara may not delete its local data. You can delete it by removing Plenara's data folder: `%APPDATA%\Plenara` on Windows, `~/Library/Application Support/Plenara` on macOS, or `~/.config/Plenara` on Linux.
 
-12.7 **Sign in with Google and Cloud sync.** Signing in with Google is optional, and Plenara works fully without it. If you sign in, Plenara saves an encrypted copy of your Plenara data in a hidden app folder in your own Google Drive and can bring it back on another computer. Your Google account and Google Drive are Third-Party Services: Google's terms and privacy policy apply to them, the copy counts in your Drive storage, and the Owner does not control or run them and runs no server of its own for this. The copy is encrypted with a sync password you choose. Keep it safe: if you forget it, nobody can open the copies, including the Owner. Restoring a copy replaces the data on that computer (Plenara keeps a safety copy first), and sign-ins to Provider Tools are never in it, so you sign in to them again on each computer. Cloud sync is a convenience, not a guaranteed backup: section 9.4 still applies, and sections 17 and 18 apply to it like the rest of Plenara.
+12.7 **Sign in with Google and Cloud sync.** Official builds of Plenara require you to sign in with a Google account before you can use them, and ask again if you sign out or Google ends the sign-in. The sign-in is between your computer and Google; the Owner doesn't receive your email address. Cloud sync itself stays optional: if you turn it on, Plenara saves an encrypted copy of your Plenara data in a hidden app folder in your own Google Drive and can bring it back on another computer. Your Google account and Google Drive are Third-Party Services: Google's terms and privacy policy apply to them, the copy counts in your Drive storage, and the Owner does not control or run them and runs no server of its own for this. The copy is encrypted with a sync password you choose. Keep it safe: if you forget it, nobody can open the copies, including the Owner. Restoring a copy replaces the data on that computer (Plenara keeps a safety copy first), and sign-ins to Provider Tools are never in it, so you sign in to them again on each computer. Cloud sync is a convenience, not a guaranteed backup: section 9.4 still applies, and sections 17 and 18 apply to it like the rest of Plenara.
 
 ## 13. Updates, Remote Configuration and kill switches
 
