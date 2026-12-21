@@ -1,13 +1,13 @@
 # Plenara Terms of Service
 
-Version 1.0. Last updated December 20, 2026. Draft for legal review, not yet in force.
+Version 1.1. Last updated December 21, 2026. Draft for legal review, not yet in force.
 
 **Key points.** This summary is only a guide. The full Terms below control if anything differs.
 
 - Plenara is free, closed-source software made by an independent developer. It is not affiliated with any AI company.
 - It runs the official AI tools you install, on your own accounts. You must follow each provider's rules.
 - Official builds ask you to sign in with a Google account before you can use them. Plenara has no account of its own, and the Owner doesn't receive your Google details.
-- Your chat history is stored only on your computer, and the Owner never receives it. Your prompts go to the AI provider you choose. Plenara itself has no telemetry.
+- Your chat history is stored on your computer, and the Owner never receives it. If you use Cloud sync, an end-to-end encrypted copy, including your AI logins, is also kept in your own Google Drive, and the Owner can't read it. Your prompts go to the AI provider you choose. Plenara itself has no telemetry.
 - You may use Plenara, but you may not copy, modify, reverse engineer, resell or redistribute it.
 - Plenara is provided "as is", and the Owner's liability is limited as far as the law allows.
 
@@ -53,7 +53,7 @@ Version 1.0. Last updated December 20, 2026. Draft for legal review, not yet in 
 
 4.3 Plenara is independent and unofficial. It is not made, endorsed, sponsored or supported by any Provider. Product names and trademarks belong to their owners and are used only to say which services Plenara works with.
 
-4.4 Plenara is designed not to ask for or store your Provider passwords, and not to read the login data that Provider Tools keep. You sign in through each Provider Tool's own sign-in flow.
+4.4 Plenara is designed not to ask for or store your Provider passwords. You sign in through each Provider Tool's own sign-in flow. Plenara does not read the login data that Provider Tools keep, except that, if you use Cloud sync, it copies the login files kept in Plenara's own data folder as described in section 12.7.
 
 ## 5. Your licence to use Plenara
 
@@ -167,7 +167,7 @@ Provider Tools and MCP servers are separate programs. They may make their own co
 
 12.6 Uninstalling Plenara may not delete its local data. You can delete it by removing Plenara's data folder: `%APPDATA%\Plenara` on Windows, `~/Library/Application Support/Plenara` on macOS, or `~/.config/Plenara` on Linux.
 
-12.7 **Sign in with Google and Cloud sync.** Official builds of Plenara require you to sign in with a Google account before you can use them, and ask again if you sign out or Google ends the sign-in. The sign-in is between your computer and Google; the Owner doesn't receive your email address. Cloud sync itself stays optional: if you turn it on, Plenara saves an encrypted copy of your Plenara data in a hidden app folder in your own Google Drive and can bring it back on another computer. Your Google account and Google Drive are Third-Party Services: Google's terms and privacy policy apply to them, the copy counts in your Drive storage, and the Owner does not control or run them and runs no server of its own for this. The copy is encrypted with a sync password you choose. Keep it safe: if you forget it, nobody can open the copies, including the Owner. Restoring a copy replaces the data on that computer (Plenara keeps a safety copy first), and sign-ins to Provider Tools are never in it, so you sign in to them again on each computer. Cloud sync is a convenience, not a guaranteed backup: section 9.4 still applies, and sections 17 and 18 apply to it like the rest of Plenara.
+12.7 **Sign in with Google and Cloud sync.** Official builds of Plenara require you to sign in with a Google account before you can use them, and ask again if you sign out or Google ends the sign-in. The sign-in is between your computer and Google; the Owner doesn't receive your email address. After you sign in, Cloud sync turns on once you choose a sync password (and you can pause it in Settings > Account). It then keeps your Plenara data in step between your computers through a hidden app folder in your own Google Drive, within seconds: your chats, projects, prompts, settings, memory, usage stats, MCP apps and skills, attached files, and a one-time copy ("seed") of the AI login files that Plenara's own data folder holds, which a computer with no login for that account takes once and then keeps its own. Everything is encrypted on your computer with your sync password before it is uploaded, so nobody else can read it, including Google and the Owner. Because the seed contains logins, anyone who has both your Google account and your sync password could use those logins: keep both safe. Your acceptance of these Terms, clipboard history, API keys, connector and MCP secrets and sign-ins, and incognito chats are never synced. Your Google account and Google Drive are Third-Party Services: Google's terms and privacy policy apply to them, the files count in your Drive storage, and the Owner does not control or run them and runs no server of its own for this. Keep your sync password safe: if you forget it, nobody can open the copies, including the Owner. Before the first time a computer that already has chats brings data in from Drive, Plenara keeps a safety copy of what it had. "Delete and sign out" removes everything Plenara keeps in your Drive. Cloud sync is a convenience, not a guaranteed backup: section 9.4 still applies, and sections 17 and 18 apply to it like the rest of Plenara.
 
 ## 13. Updates, Remote Configuration and kill switches
 
