@@ -1,15 +1,11 @@
 #!/usr/bin/env bash
-# Downloads the latest Plenara AppImage from github.com/darealKin/Plenara-AI and makes it runnable.
+# Downloads the Plenara 1.71.0 AppImage from github.com/plenara-development-team/plenara-ai and makes it runnable.
 # Usage: bash install-plenara.sh
 set -euo pipefail
 
-API="https://api.github.com/repos/darealKin/Plenara-AI/releases/latest"
-URL=$(curl -fsSL "$API" | grep -o '"browser_download_url": *"[^"]*\.AppImage"' | head -n 1 | sed 's/.*"\(https[^"]*\)"/\1/')
-if [ -z "$URL" ]; then
-  echo "Couldn't find the Plenara AppImage on the latest release." >&2
-  echo "Get it by hand: https://github.com/darealKin/Plenara-AI/releases/latest" >&2
-  exit 1
-fi
+# Mac and Linux stay on this version for now (newer releases are Windows only).
+VERSION="1.71.0"
+URL="https://github.com/plenara-development-team/plenara-ai/releases/download/v${VERSION}/Plenara-${VERSION}-x86_64.AppImage"
 
 DIR="$HOME/Applications"
 mkdir -p "$DIR" 2>/dev/null || DIR="$PWD"

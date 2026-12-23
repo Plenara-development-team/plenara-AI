@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Downloads the latest Plenara for macOS from github.com/darealKin/Plenara-AI and puts it in Applications.
+# Downloads Plenara 1.71.0 for macOS from github.com/plenara-development-team/plenara-ai and puts it in Applications.
 # Usage: bash install-plenara.sh
 set -euo pipefail
 
@@ -13,17 +13,9 @@ if [ "$(uname -m)" = "arm64" ] || [ "$(sysctl -in sysctl.proc_translated 2>/dev/
   ARCH="arm64"
 fi
 
-API="https://api.github.com/repos/darealKin/Plenara-AI/releases/latest"
-URL=$(curl -fsSL "$API" | grep -o "\"browser_download_url\": *\"[^\"]*-${ARCH}\.dmg\"" | head -n 1 | sed 's/.*"\(https[^"]*\)"/\1/')
-if [ -z "$URL" ]; then
-  echo "Couldn't find the Plenara Mac download on the latest release." >&2
-  echo "Get it by hand: https://github.com/darealKin/Plenara-AI/releases/latest" >&2
-  exit 1
-fi
-case "$URL" in
-  https://github.com/darealKin/Plenara-AI/releases/download/*) ;;
-  *) echo "Unexpected download address: $URL" >&2; exit 1 ;;
-esac
+# Mac and Linux stay on this version for now (newer releases are Windows only).
+VERSION="1.71.0"
+URL="https://github.com/plenara-development-team/plenara-ai/releases/download/v${VERSION}/Plenara-${VERSION}-${ARCH}.dmg"
 
 TMP=$(mktemp -d)
 MNT="$TMP/mnt"
